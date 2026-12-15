@@ -1,0 +1,8 @@
+node_modules
+.next
+.pglite
+out
+.vercel
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
